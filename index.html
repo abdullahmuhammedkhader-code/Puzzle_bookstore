@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>PUZZLE</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+    integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+    integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+    crossorigin="anonymous"></script>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=BBH+Bartle&family=Ewert&family=New+Rocker&family=Oswald:wght@200..700&family=Outfit:wght@100..900&family=Roboto+Slab:wght@100..900&family=Rye&display=swap"
+    rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body data-bs-theme="dark">
+  <!-- nav -->
+  <nav class="navbar navbar-expand-lg bg-body-tertiary container-fluid">
+    <div class="container-fluid">
+      <a class="navbar-brand" href="#"><img width="70px" height="70px" src="./logo.png" alt=""></a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent"
+        aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarSupportedContent">
+        <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+          <li class="nav-item">
+            <a class="nav-link active" aria-current="page" href="#">Home</a>
+          </li>
+          <li class=" d-flex nav-item">
+            <a class="nav-link" href="#collection">Our Collection</a>
+          </li>
+          <li>
+            <a class="nav-link" href="#refurb">Refurbished</a>
+          </li>
+          <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+              More..
+            </a>
+            <ul class="dropdown-menu">
+              <li><a class="dropdown-item" href="#">Links to books</a></li>
+              <li><a class="dropdown-item" href="#">Refurbished</a></li>
+              <li>
+                <hr class="dropdown-divider">
+              </li>
+              <li><a class="dropdown-item" href="#">Readers Community</a></li>
+            </ul>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link disabled" aria-disabled="true">Disabled</a>
+          </li>
+        </ul>
+        <form class="d-flex" role="search">
+          <input class="form-control me-2" type="search" placeholder="Search" aria-label="Search" />
+          <button class="btn btn-outline-secondary" type="submit">Search</button>
+        </form>
+      </div>
+    </div>
+  </nav>
+  <!-- Caraousel -->
+  <div id="carouselExampleInterval" class="carousel slide container-fluid mb-4 border rounded" data-bs-ride="carousel">
+    <div class="carousel-inner">
+      <div class="carousel-item active" data-bs-interval="3000">
+        <img src="./Carasoul Img 1.png" class="d-block w-100" alt="img1">
+      </div>
+      <div class="carousel-item" data-bs-interval="3000">
+        <img src="./carasoul img 2.png" class="d-block w-100" alt="img2">
+      </div>
+      <div class="carousel-item" data-bs-interval="3000">
+        <img src="./carasoul img 3.png" class="d-block w-100" alt="img3">
+      </div>
+    </div>
+
+  </div>
+
+
+
+  <!-- Home -->
+  <div class="container-fluid row text-center mb-4 d-flex justify-content-center align-items-center">
+    <div class="text-center my-4  col-md-6 text-center ">
+      <h1 class="homehead ">HOME TO THE GREATEST COLLECTION</h1>
+      <p>Puzzle Bookstore is a thoughtfully designed haven for curious minds, where every shelf invites discovery and
+        every corner sparks imagination. Blending modern aesthetics with a warm, welcoming atmosphere, Puzzle offers a
+        carefully curated collection of books across genres—literature, philosophy, art, self-growth, and contemporary
+        thought. More than just a place to buy books, it is a space to pause, explore ideas, and lose yourself in
+        stories that challenge, inspire, and connect.
+        <br>
+        At Puzzle, reading is treated as an experience rather than a transaction. With open reading areas, natural
+        light, and a calm, creative environment, the bookstore encourages conversations, quiet reflection, and community
+        engagement. Whether you are searching for a life-changing read, a thoughtful gift, or simply a peaceful space to
+        spend time, Puzzle Bookstore brings people together through the shared joy of books—one piece of the puzzle at a
+        time.
+      </p>
+    </div>
+    <img class=" col-md-6 rounded-5 img-fluid border " src="./Bookstore_1.png" alt="homeimg1">
+  </div>
+  <!-- modal 1 -->
+  <!-- Button trigger modal -->
+<h1 class="homehead text-center">OUR Valued COLLECTIONs</h1>
+  <div id="collection" class="books text-center container-fluid d-flex flex-wrap justify-content-center">
+    
+    <button type="button" class="btn btn-secondary m-4" data-bs-toggle="modal" data-bs-target="#exampleModal1">
+      <img src="./alchemist.jfif" alt="">
+    </button>
+    <button type="button" class="btn btn-secondary m-4" data-bs-toggle="modal" data-bs-target="#exampleModal2">
+      <img src="./harry potter chamber of secrets.jfif" alt="">
+    </button>
+<button type="button" class="btn btn-secondary m-4" data-bs-toggle="modal" data-bs-target="#exampleModal2">
+      <img src="./Harry potter Philosopher Stone.jfif" alt="">
+    </button>
+<button type="button" class="btn btn-secondary m-4" data-bs-toggle="modal" data-bs-target="#exampleModal2">
+      <img src="./Harry potter Prisoners of Azkban.jfif" alt="">
+    </button>
+<button type="button" class="btn btn-secondary m-4" data-bs-toggle="modal" data-bs-target="#exampleModal2">
+      <img src="./Harry Potter Half blood Prince.jfif" alt="">
+    </button>
+<button type="button" class="btn btn-secondary m-4" data-bs-toggle="modal" data-bs-target="#Modal4">
+      <img src="./Rich Dad Poor Dad.jfif" alt="">
+    </button>
+<button type="button" class="btn btn-secondary m-4" data-bs-toggle="modal" data-bs-target="#Modal3">
+      <img src="./Surrounded by idiots.png" alt="">
+    </button>
+  </div>
+  <h1 id="refurb" class="homehead text-center">REFURBISED COLLECTION</h1>
+<Div class="Refurbised text-center container-fluid d-flex flex-wrap justify-content-center ">
+      <button type="button" class="btn btn-secondary m-4" data-bs-toggle="modal" data-bs-target="#Modal5">
+      <img src="./Surrounded by psychopaths.png" alt="">
+    </button>
+    <button type="button" class="btn btn-secondary m-4" data-bs-toggle="modal" data-bs-target="#Modal6">
+      <img src="./Understanding Four Madhabs.jfif" alt="">
+    </button>
+<button type="button" class="btn btn-secondary m-4" data-bs-toggle="modal" data-bs-target="#Modal7">
+      <img src="./British Muslim Identity.jfif" alt="">
+    </button>
+</Div>
+<!-- Form -->
+<form class=" justify-content-center p-5 formenquire m-4">
+  <div class="mb-3">
+    <label for="exampleInputEmail1" class="form-label">Email address</label>
+    <input type="email" class="form-control" id="exampleInputEmail1" aria-describedby="emailHelp">
+    <div id="emailHelp" class="form-text">We'll never share your email with anyone else.</div>
+  </div>
+  <div class="mb-3">
+    <label for="exampleInputPassword1" class="form-label">Password</label>
+    <input type="password" class="form-control" id="exampleInputPassword1">
+  </div>
+  <div class="mb-3 form-check">
+    <input type="checkbox" class="form-check-input" id="exampleCheck1">
+    <label class="form-check-label" for="exampleCheck1">Check me out</label>
+  </div>
+  <button type="submit" class="btn subbotton ">Submit</button>
+</form>
+<footer class="m-3 text-center justify-content-center">
+Puzzle Bookstore Website- January 2026, All rights Reserved to &reg; Abdullah Muhammed
+</footer>
+
+  <!-- Modal -->
+  <Div class="modelcontainer">
+    <div class="modal fade" id="exampleModal1" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+      <div class="modal-dialog .modal-dialog-scrollable">
+        <div class="modal-content">
+          <div class="modal-header text-center">
+            <h1 class="modal-title fs-5 text-center" id="exampleModalLabel">The Alchemist</h1>
+            <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+          </div>
+          <div class="modal-body">
+            The Alchemist by Paulo Coelho is a philosophical novel that follows Santiago, a young Andalusian shepherd,
+            on his journey to discover his “Personal Legend,” or true purpose in life. What begins as a simple quest for
+            treasure near the Egyptian pyramids gradually transforms into a deeper exploration of self-belief, faith,
+            and destiny. Along the way, Santiago encounters mentors like the alchemist and the king Melchizedek, who
+            guide him to listen to his heart and recognize the signs the universe places before him.
+            At its core, The Alchemist emphasizes that the pursuit of one’s dreams is as important as the destination
+            itself. The novel highlights themes of perseverance, spiritual growth, and the interconnectedness of all
+            things, suggesting that when a person is truly committed to their dreams, the universe conspires to help
+            them succeed.
+          </div>
+          <div class="modal-footer">
+            <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Go Back</button>
+            <button type="button" class="btn btn-primary ">Buy Now</button>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="modal fade" id="exampleModal2" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+      <div class="modal-dialog .modal-dialog-scrollable">
+        <div class="modal-content">
+          <div class="modal-header text-center">
+            <h1 class="modal-title fs-5 text-center" id="exampleModalLabel">Harry Potter Series</h1>
+            <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+          </div>
+          <div class="modal-body">
+            The Harry Potter series, spanning seven unforgettable books, follows the journey of a young wizard, Harry Potter, as he grows from an orphaned boy into a brave hero destined to confront the dark wizard Lord Voldemort. Across the seven parts, the series beautifully explores themes of friendship, courage, sacrifice, and the battle between good and evil, all set within the richly imagined world of Hogwarts and the wider wizarding community. The story matures with each book, making it a timeless read for both young readers and adults.
+          </div>
+          <div class="modal-footer">
+            <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Go Back</button>
+            <button type="button" class="btn btn-primary ">Buy Now</button>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="modal fade" id="Modal4" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+      <div class="modal-dialog .modal-dialog-scrollable">
+        <div class="modal-content">
+          <div class="modal-header text-center">
+            <h1 class="modal-title fs-5 text-center" id="exampleModalLabel">Rich Dad Poor Dad</h1>
+            <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+          </div>
+          <div class="modal-body">
+           Rich Dad Poor Dad by Robert Kiyosaki focuses on reshaping the way people think about money, work, and wealth. Through the contrasting perspectives of a “rich dad” and a “poor dad,” the book emphasizes financial literacy, building assets, and developing a mindset that values long-term financial independence over traditional job security. It challenges conventional beliefs about education and success, encouraging readers to take control of their financial future.
+          </div>
+          <div class="modal-footer">
+            <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Go Back</button>
+            <button type="button" class="btn btn-primary ">Buy Now</button>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="modal fade" id="Modal3" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+      <div class="modal-dialog .modal-dialog-scrollable">
+        <div class="modal-content">
+          <div class="modal-header text-center">
+            <h1 class="modal-title fs-5 text-center" id="exampleModalLabel"> Surrounded by Idiots</h1>
+            <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+          </div>
+          <div class="modal-body">
+            Surrounded by Idiots by Thomas Erikson offers an engaging look into human behavior and communication styles using a simple color-coded personality model. The book helps readers understand why people think and act differently, and how miscommunication often arises from these differences. By learning to recognize and adapt to various personality types, readers can improve relationships, leadership skills, and everyday interactions.
+          </div>
+          <div class="modal-footer">
+            <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Go Back</button>
+            <button type="button" class="btn btn-primary ">Buy Now</button>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="modal fade" id="Modal5" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+      <div class="modal-dialog .modal-dialog-scrollable">
+        <div class="modal-content">
+          <div class="modal-header text-center">
+            <h1 class="modal-title fs-5 text-center" id="exampleModalLabel"> Surrounded by Psycopaths</h1>
+            <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+          </div>
+          <div class="modal-body">
+           Surrounded by Psychopaths by Thomas Erikson delves into the darker side of human behavior, focusing on manipulative, controlling, and emotionally harmful personality types. The book helps readers identify warning signs of toxic behavior in workplaces, relationships, and social settings, while offering practical strategies to protect oneself through boundaries, awareness, and effective communication.
+          </div>
+          <div class="modal-footer">
+            <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Go Back</button>
+            <button type="button" class="btn btn-primary ">Buy Now</button>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="modal fade" id="Modal6" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+      <div class="modal-dialog .modal-dialog-scrollable">
+        <div class="modal-content">
+          <div class="modal-header text-center">
+            <h1 class="modal-title fs-5 text-center" id="exampleModalLabel"> Four Madhabs</h1>
+            <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+          </div>
+          <div class="modal-body">
+            Understanding the Four Madhhabs by Abdal Hakim Murad presents a clear and respectful introduction to the four major Sunni schools of Islamic law—Hanafi, Maliki, Shafi‘i, and Hanbali. The book explains their historical roots, methodological differences, and shared foundations, highlighting the wisdom of scholarly diversity and the importance of unity, balance, and tradition in Islamic practice.
+          </div>
+          <div class="modal-footer">
+            <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Go Back</button>
+            <button type="button" class="btn btn-primary ">Buy Now</button>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="modal fade" id="Modal7" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+      <div class="modal-dialog .modal-dialog-scrollable">
+        <div class="modal-content">
+          <div class="modal-header text-center">
+            <h1 class="modal-title fs-5 text-center" id="exampleModalLabel">British Muslims</h1>
+            <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+          </div>
+          <div class="modal-body">
+            British Muslim Identity by T. J. Winter explores the evolving identity of Muslims living in Britain, addressing themes of faith, culture, integration, and modern challenges. Through historical and contemporary analysis, the book reflects on how British Muslims navigate their religious values within a Western society, offering thoughtful insights into belonging, resilience, and the future of Muslim communities.
+          </div>
+          <div class="modal-footer">
+            <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Go Back</button>
+            <button type="button" class="btn btn-primary ">Buy Now</button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+  </Div>
+  </body>
+
+</html>

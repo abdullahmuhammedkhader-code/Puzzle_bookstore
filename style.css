@@ -1,0 +1,18 @@
+*{
+    margin: 0;
+}
+.homehead{
+   font-family: "BBH Bartle", sans-serif;
+   color: #FCD822;
+}
+.subbotton{
+    background-color: #FCD822;
+    color: black;
+}
+.formenquire{
+    border:solid #FCD822;
+    border-radius: 10px;
+}
+footer{
+    color: #FCD822;
+}
